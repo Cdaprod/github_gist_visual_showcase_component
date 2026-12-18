@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 Below is a complete example of a `GitHubGistComponent.tsx` file that uses React Three Fiber (r3f) for 3D rendering and Apollo Client to fetch GitHub Gists using GraphQL. In this example, each gist is represented by a glowing chain link. When clicked, it displays gist details like description and forks count.
 
 Firstly, please replace `YOUR_GITHUB_ACCESS_TOKEN_HERE` with your GitHub personal access token.
